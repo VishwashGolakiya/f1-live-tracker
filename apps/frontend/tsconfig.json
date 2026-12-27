@@ -1,9 +1,0 @@
-{
-  "extends": "../../tsconfig.base.json",
-  "compilerOptions": {
-    "jsx": "react-jsx",
-    "baseUrl": "./src",
-    "types": ["vite/client", "node"]
-  },
-  "include": ["src", "test"]
-}
